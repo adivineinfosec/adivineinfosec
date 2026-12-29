@@ -1,16 +1,24 @@
-## Hi there 👋
+# Adivine Infosec
 
-<!--
-**adivineinfosec/adivineinfosec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**We hack you first, so attackers don't.**
 
-Here are some ideas to get you started:
+Adivine Infosec is a cyber security company in Noida, India, working in offensive cyber security, digital forensics and compliance audit.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What we do
+
+- **Offensive security:** VAPT for web, API, mobile, network and cloud, red and purple teaming, phishing simulation
+- **AI security:** testing of AI systems, LLMs and chatbots, including prompt injection and agentic workflows
+- **Digital forensics and incident response:** data breach and ransomware investigation, malware and deepfake analysis
+- **Compliance audit:** DPDP Act, ISO 27001, SOC 2, PCI DSS, RBI, SEBI CSCRF and IRDAI readiness
+
+## How we work
+
+Written authorisation before any testing, work under NDA, same-day alerts on urgent findings and a retest after fixes.
+
+## Find us
+
+- Website: <https://www.adivineinfosec.com>
+- Articles: <https://medium.com/@adivineinfosec>
+- LinkedIn: <https://www.linkedin.com/company/adivineinfosec>
+- YouTube: <https://www.youtube.com/@adivineinfosec>
+- Email: info@adivineinfosec.com
